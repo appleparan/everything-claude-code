@@ -98,7 +98,7 @@ DEBUG=false
 
 - `/tdd` - Test-driven development workflow
 - `/plan` - Create implementation plan
-- `/code-review` - Review code quality
+- `/dual-review` - Review code quality
 - `/build-fix` - Fix build errors
 
 ## Git Workflow

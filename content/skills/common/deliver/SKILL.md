@@ -1,9 +1,9 @@
 ---
-name: ship
-description: End-to-end delivery workflow — plan the work, open a GitHub issue, create a worktree under .claude/worktrees/, implement with TDD, make staged commits, run the project quality gate, open a PR from the worktree branch, then await merge before safe cleanup. When no forge CLI (gh/glab) is available, falls back to a local record mode using Change trailers and docs/changes/ documents. Use when the user asks to "ship" a feature/fix or wants the full deliver-to-PR flow.
+name: deliver
+description: End-to-end delivery workflow — plan the work, open a GitHub issue, create a worktree under .claude/worktrees/, implement with TDD, make staged commits, run the project quality gate, open a PR from the worktree branch, then await merge before safe cleanup. When no forge CLI (gh/glab) is available, falls back to a local record mode using Change trailers and docs/changes/ documents. Use when the user asks to "deliver" a feature/fix or wants the full deliver-to-PR flow.
 ---
 
-# Ship
+# Deliver
 
 Take a unit of work from idea to merged PR using the project's isolated-worktree
 workflow. This skill chains the full lifecycle and hands off to the `cleanup`

@@ -5,7 +5,7 @@ This map records the command surface after the selective upstream port. Paths us
 | Command | Primary agent or skill | Notes |
 |---------|------------------------|-------|
 | `/plan` | `agents/common/planner.md` | General implementation planning |
-| `/code-review` | `agents/node/node-code-reviewer.md` | General code review command |
+| `/dual-review` | `agents/node/node-code-reviewer.md` | General code review command |
 | `/python-review` | `agents/python/python-reviewer.md` | Python review with local `uv`, `ruff`, and `ty` guidance |
 | `/fastapi-review` | `agents/python/fastapi-reviewer.md`, `skills/python/fastapi-patterns/` | FastAPI-specific review |
 | `/rust-build` | `agents/rust/rust-build-resolver.md` | Rust build and borrow-checker repair |
