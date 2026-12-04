@@ -108,7 +108,7 @@ After planning:
 
 - Use `/tdd` to implement with test-driven development
 - Use `/build-fix` if build errors occur
-- Use `/code-review` to review completed implementation
+- Use `/dual-review` to review completed implementation
 
 ## Related Agents
 

@@ -50,7 +50,7 @@ non-trivial work, write the plan to `IMPLEMENTATION_PLAN.md` in the
 worktree root and keep its status current. It is a working document
 for agents to follow during the session — never commit it (add it to
 `.git/info/exclude` if needed); the durable record of the work lives
-in the issue/PR or the change's `docs/changes/` document. The `ship`
+in the issue/PR or the change's `docs/changes/` document. The `deliver`
 skill covers the full plan → issue → worktree → TDD → PR flow,
 including the local record fallback when `gh`/`glab` are unavailable.
 

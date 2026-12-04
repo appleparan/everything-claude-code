@@ -179,7 +179,7 @@ Run: `uv run ruff format app/routes/user.py app/services/auth.py`
 ## Integration with Other Commands
 
 - Use `/python-test` first to ensure tests pass
-- Use `/code-review` for non-Python specific concerns
+- Use `/dual-review` for non-Python specific concerns
 - Use `/python-review` before committing
 - Use `/build-fix` if static analysis tools fail
 
